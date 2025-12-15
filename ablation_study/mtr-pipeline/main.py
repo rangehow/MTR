@@ -1,0 +1,1 @@
+/mnt/dolphinfs/ssd_pool/docker/user/hadoop-aipnlp/BERT_TRAINING_SERVICE/platform/dataset/Ti-Ma/wikipedia_2018/main

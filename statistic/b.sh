@@ -1,0 +1,1 @@
+document_dir='/mnt/dolphinfs/ssd_pool/docker/user/hadoop-aipnlp/INS/ruanjunhao04/datasets/coral/passage_corpus.json'

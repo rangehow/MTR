@@ -1,0 +1,17 @@
+tempfile/
+mtr-data-dumps/
+*.hope
+upload_dataset.sh
+*.xlsx
+__pycache__/
+*.csv
+*.gz
+a.py
+b.py
+c.py
+*.jsonl
+*.json
+*.png
+*.html
+*.arrow
+*.zip

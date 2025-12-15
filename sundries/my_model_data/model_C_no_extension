@@ -1,0 +1,10 @@
+{
+    "1": {
+        "recall@20": 0.9,
+        "other_metric": 0.7
+    },
+    "2": {
+        "recall@20": 0.88,
+        "other_metric": 0.8
+    }
+}
